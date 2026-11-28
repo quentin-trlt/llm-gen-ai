@@ -1,0 +1,8 @@
+[
+  {"question":"What is the main purpose of the original RAG method?","expected_sources":["2005.11401v1.pdf"],"keywords":["retrieval","generation"]},
+  {"question":"How does the From Local to Global Graph RAG approach support broad corpus questions?","expected_sources":["2404.16130.pdf"],"keywords":["community","summaries"]},
+  {"question":"What does RAPTOR organize for retrieval?","expected_sources":["2401.18059.pdf"],"keywords":["tree","summaries"]},
+  {"question":"How does Query2doc expand a query?","expected_sources":["2303.07678.pdf"],"keywords":["pseudo-document"]},
+  {"question":"Which dimensions does ARES evaluate in a RAG system?","expected_sources":["2311.09476.pdf"],"keywords":["context relevance","faithfulness","answer relevance"]},
+  {"question":"What is the cafeteria menu next Tuesday?","expected_sources":[],"keywords":["not in the supplied","do not know"]}
+]

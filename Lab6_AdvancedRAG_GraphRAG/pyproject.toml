@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lab-06-advanced-rag-graphrag"
+version = "0.1.0"
+description = "Student scaffold for advanced RAG and GraphRAG"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "pymupdf>=1.24"]
+
+[project.optional-dependencies]
+vertex = ["google-genai>=1.0", "google-auth>=2.28"]
+ragas = ["ragas>=0.4", "openai>=1.30", "litellm>=1.40"]
+all = ["google-genai>=1.0", "google-auth>=2.28"]
+
+[project.scripts]
+lab6 = "lab06.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

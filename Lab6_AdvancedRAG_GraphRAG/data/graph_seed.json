@@ -1,0 +1,15 @@
+{
+  "triples": [
+    {"subject": "City Mobility Office", "relation": "funds", "object": "Connected Mobility Program", "chunk_id": "01-mobility-plan.md#text-0"},
+    {"subject": "Connected Mobility Program", "relation": "funds", "object": "NightLink pilot", "chunk_id": "01-mobility-plan.md#text-0"},
+    {"subject": "Connected Mobility Program", "relation": "funds", "object": "station accessibility upgrades", "chunk_id": "01-mobility-plan.md#text-0"},
+    {"subject": "MetroWorks", "relation": "operates", "object": "Route Blue", "chunk_id": "02-routes.md#text-0"},
+    {"subject": "MetroWorks", "relation": "operates", "object": "NightLink pilot", "chunk_id": "04-nightlink.md#text-0"},
+    {"subject": "Northstar Technical University", "relation": "evaluates", "object": "NightLink pilot", "chunk_id": "04-nightlink.md#text-0"},
+    {"subject": "Northstar Technical University", "relation": "audits", "object": "lift availability", "chunk_id": "03-accessibility.md#text-0"},
+    {"subject": "Connected Mobility Program", "relation": "funds", "object": "depot charging equipment", "chunk_id": "05-energy.md#text-0"},
+    {"subject": "MetroWorks", "relation": "operates", "object": "electric bus fleet", "chunk_id": "05-energy.md#text-0"},
+    {"subject": "electric bus fleet", "relation": "charges at", "object": "Riverside depot", "chunk_id": "05-energy.md#text-0"},
+    {"subject": "Route Blue", "relation": "connects", "object": "Riverside", "chunk_id": "02-routes.md#text-0"}
+  ]
+}

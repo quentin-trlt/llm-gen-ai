@@ -1,0 +1,225 @@
+{
+  "source_manifest": "data/pdf_sources.json",
+  "requested": 24,
+  "downloaded": 24,
+  "skipped_existing": 0,
+  "failed": 0,
+  "files": [
+    {
+      "id": "1706.03762v1",
+      "title": "Attention Is All You Need",
+      "url": "https://arxiv.org/pdf/1706.03762v1",
+      "file": "1706.03762v1.pdf",
+      "bytes": 2128686,
+      "sha256": "0a9bff1be3575cf9fe26a4a3d3a9175bc791ecec90de8b9deba4cff75d2b9476",
+      "status": "downloaded"
+    },
+    {
+      "id": "1810.04805v1",
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "url": "https://arxiv.org/pdf/1810.04805v1",
+      "file": "1810.04805v1.pdf",
+      "bytes": 592173,
+      "sha256": "58534a3c000cbcc60ed64e999a2d9ed839edc2d9894e4449e9d79e1118b5e5ba",
+      "status": "downloaded"
+    },
+    {
+      "id": "1908.10084v1",
+      "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+      "url": "https://arxiv.org/pdf/1908.10084v1",
+      "file": "1908.10084v1.pdf",
+      "bytes": 548961,
+      "sha256": "92366d22fc0521350d6cbe0ad72bcee754f90e88181d7b4a8e2adb1e7e594fec",
+      "status": "downloaded"
+    },
+    {
+      "id": "2004.04906v1",
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "url": "https://arxiv.org/pdf/2004.04906v1",
+      "file": "2004.04906v1.pdf",
+      "bytes": 364271,
+      "sha256": "2b03fbde33c88fcf82091e6325806bd2656ca777032471e182c602c76ccdab01",
+      "status": "downloaded"
+    },
+    {
+      "id": "2005.11401v1",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "url": "https://arxiv.org/pdf/2005.11401v1",
+      "file": "2005.11401v1.pdf",
+      "bytes": 837243,
+      "sha256": "25b55fd0f7c6c91cbe2c88690a33923077103e8f563d154faa1ce11d3527e601",
+      "status": "downloaded"
+    },
+    {
+      "id": "2005.14165v1",
+      "title": "Language Models are Few-Shot Learners",
+      "url": "https://arxiv.org/pdf/2005.14165v1",
+      "file": "2005.14165v1.pdf",
+      "bytes": 6754784,
+      "sha256": "f756a2d3e23c2770a3e8c4354965e98d37411c18aab91556df0c335675dec396",
+      "status": "downloaded"
+    },
+    {
+      "id": "2201.11903v1",
+      "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+      "url": "https://arxiv.org/pdf/2201.11903v1",
+      "file": "2201.11903v1.pdf",
+      "bytes": 1454242,
+      "sha256": "3d40493ec4bcba922882db6e29e394eb9a2449721a5eb94f05e47aee7ad46752",
+      "status": "downloaded"
+    },
+    {
+      "id": "2203.11171v1",
+      "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+      "url": "https://arxiv.org/pdf/2203.11171v1",
+      "file": "2203.11171v1.pdf",
+      "bytes": 6139595,
+      "sha256": "ed1ef6f3ff521a53b9cb873e8fad7991984a5c747ca0ae92d83d4e01e4f39326",
+      "status": "downloaded"
+    },
+    {
+      "id": "2203.02155v1",
+      "title": "Training Language Models to Follow Instructions with Human Feedback",
+      "url": "https://arxiv.org/pdf/2203.02155v1",
+      "file": "2203.02155v1.pdf",
+      "bytes": 1797405,
+      "sha256": "c1984bb50a5b90fddb895fdc3a0f72e5bc977148c9f63ef6040cbe7a3e1f0d98",
+      "status": "downloaded"
+    },
+    {
+      "id": "2307.03172v1",
+      "title": "Lost in the Middle: How Language Models Use Long Contexts",
+      "url": "https://arxiv.org/pdf/2307.03172v1",
+      "file": "2307.03172v1.pdf",
+      "bytes": 804284,
+      "sha256": "c8070998fc12d9652d4f3b2e3094a4d6f438ed47a18539e04f07e5dbb9891f9e",
+      "status": "downloaded"
+    },
+    {
+      "id": "2309.15217",
+      "title": "RAGAS: Automated Evaluation of Retrieval Augmented Generation",
+      "url": "https://arxiv.org/pdf/2309.15217",
+      "file": "2309.15217.pdf",
+      "bytes": 231984,
+      "sha256": "6c24762a3f277fd120ed1adf34b01420ecf92f18ff6d1b5435fa0a09cb804ecb",
+      "status": "downloaded"
+    },
+    {
+      "id": "2311.09476",
+      "title": "ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems",
+      "url": "https://arxiv.org/pdf/2311.09476",
+      "file": "2311.09476.pdf",
+      "bytes": 786035,
+      "sha256": "16f092b08cce88da551a15a978b51721199e93dc95df406089813411fa51ebec",
+      "status": "downloaded"
+    },
+    {
+      "id": "2408.08067",
+      "title": "RAGChecker: A Fine-grained Framework for Diagnosing Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/pdf/2408.08067",
+      "file": "2408.08067.pdf",
+      "bytes": 2553412,
+      "sha256": "1034bf8f0b909895540e093f2d42d6d81f1dfae51711fcf1b0379dc834c084c2",
+      "status": "downloaded"
+    },
+    {
+      "id": "2404.16130",
+      "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+      "url": "https://arxiv.org/pdf/2404.16130",
+      "file": "2404.16130.pdf",
+      "bytes": 6893854,
+      "sha256": "730f1a9f38d16689900969a3eeeb1b31e45eda1dcc1f37a043afa90aff76c867",
+      "status": "downloaded"
+    },
+    {
+      "id": "2501.00309",
+      "title": "Retrieval-Augmented Generation with Graphs (GraphRAG)",
+      "url": "https://arxiv.org/pdf/2501.00309",
+      "file": "2501.00309.pdf",
+      "bytes": 8896579,
+      "sha256": "737b0b8fe0aa8459429b5906d66d0bfcb5246c488add534d3ce23f58a0f7b7fc",
+      "status": "downloaded"
+    },
+    {
+      "id": "2310.11511",
+      "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+      "url": "https://arxiv.org/pdf/2310.11511",
+      "file": "2310.11511.pdf",
+      "bytes": 1405127,
+      "sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "status": "downloaded"
+    },
+    {
+      "id": "2401.18059",
+      "title": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval",
+      "url": "https://arxiv.org/pdf/2401.18059",
+      "file": "2401.18059.pdf",
+      "bytes": 2547113,
+      "sha256": "01319e2e6e6ecfd504ee1bbda41d023f9e060bd3505ab3c161baa1d6d696cf75",
+      "status": "downloaded"
+    },
+    {
+      "id": "2405.14831",
+      "title": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+      "url": "https://arxiv.org/pdf/2405.14831",
+      "file": "2405.14831.pdf",
+      "bytes": 3404698,
+      "sha256": "14671c78fc7de99d83bb9e52e2d5b335d4756066925e67df1a25c0e272133aad",
+      "status": "downloaded"
+    },
+    {
+      "id": "2303.07678",
+      "title": "Query2doc: Query Expansion with Large Language Models",
+      "url": "https://arxiv.org/pdf/2303.07678",
+      "file": "2303.07678.pdf",
+      "bytes": 403496,
+      "sha256": "84af62e88fb8857f68ae08bb49e6674e6921b789c8f929185444fad6d6cfe747",
+      "status": "downloaded"
+    },
+    {
+      "id": "2210.03629",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "url": "https://arxiv.org/pdf/2210.03629",
+      "file": "2210.03629.pdf",
+      "bytes": 633805,
+      "sha256": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+      "status": "downloaded"
+    },
+    {
+      "id": "2302.04761",
+      "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+      "url": "https://arxiv.org/pdf/2302.04761",
+      "file": "2302.04761.pdf",
+      "bytes": 657966,
+      "sha256": "6d7483d94653008e40c2058a1c22441c92e3713dae278b6361e8efc447c99522",
+      "status": "downloaded"
+    },
+    {
+      "id": "2402.07630",
+      "title": "G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering",
+      "url": "https://arxiv.org/pdf/2402.07630",
+      "file": "2402.07630.pdf",
+      "bytes": 4747389,
+      "sha256": "c88093cd95417a12b8c7166ecc1132c9b52d077a4f73f84e7100e25722902b98",
+      "status": "downloaded"
+    },
+    {
+      "id": "2112.01488",
+      "title": "ColBERTv2: Effective and Efficient Retrieval via Lightweight Late Interaction",
+      "url": "https://arxiv.org/pdf/2112.01488",
+      "file": "2112.01488.pdf",
+      "bytes": 1081592,
+      "sha256": "46e0a2712eabf9e0b9486120356a2110f65516fa7e0d75c35e9ee3eef9ea78c0",
+      "status": "downloaded"
+    },
+    {
+      "id": "2109.10086",
+      "title": "SPLADE v2: Sparse Lexical and Expansion Model for Information Retrieval",
+      "url": "https://arxiv.org/pdf/2109.10086",
+      "file": "2109.10086.pdf",
+      "bytes": 642058,
+      "sha256": "d22837fafd080738b632fe8c4d2326d6b81cd0b15003166488a86df3e928854a",
+      "status": "downloaded"
+    }
+  ]
+}

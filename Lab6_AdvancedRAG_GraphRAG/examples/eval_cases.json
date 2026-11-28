@@ -1,0 +1,9 @@
+[
+  {"question": "Which organization operates Route Blue?", "expected_sources": ["02-routes.md"], "keywords": ["MetroWorks"], "graph_entities": ["Route Blue"]},
+  {"question": "Which organization evaluates the NightLink pilot, and which office reviews the evaluation?", "expected_sources": ["04-nightlink.md", "01-mobility-plan.md"], "keywords": ["Technical University", "Mobility Office"], "graph_entities": ["NightLink pilot"]},
+  {"question": "How is the City Mobility Office connected to the NightLink pilot through the program?", "expected_sources": ["01-mobility-plan.md", "04-nightlink.md"], "keywords": ["funds", "operates"], "graph_entities": ["City Mobility Office", "NightLink pilot"]},
+  {"question": "What is the Route Blue weekday evening end time?", "expected_sources": ["02-routes.md"], "keywords": ["23:30"], "graph_entities": ["Route Blue"]},
+  {"question": "Has the NightLink pilot been extended?", "expected_sources": ["04-nightlink.md"], "keywords": ["does not state", "not stated"], "graph_entities": ["NightLink pilot"]},
+  {"question": "Did transport emissions fall by 12 percent city-wide?", "expected_sources": ["05-energy.md"], "keywords": ["does not", "not claim"], "graph_entities": ["Northstar Technical University"]},
+  {"question": "What is the cafeteria menu next Tuesday?", "expected_sources": [], "keywords": ["do not know", "not in the supplied"], "graph_entities": []}
+]
